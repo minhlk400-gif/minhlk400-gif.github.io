@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trường Mầm non Vườn Tuổi Thơ</title>
+<meta name="claude:search" content="Trang web demo của Trường Mầm non Vườn Tuổi Thơ. Phụ huynh xem lớp học, hoạt động, tuyển sinh, học phí và liên hệ. Giao diện hoạt hình nhiều màu với cảnh sân trường.">
+<meta name="description" content="Trường Mầm non Vườn Tuổi Thơ: lớp học, hoạt động, tuyển sinh, học phí và liên hệ.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#fff8fb;--card:#fff;--ink:#24413a;--leaf:#23864a;--sky:#bfe6ff;--berry:#d13a6b;--soft:#ffe9f3;--on:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#121d24;--card:#1c2b34;--ink:#eef6f2;--leaf:#78d996;--sky:#1d3557;--berry:#ff8fb3;--soft:#17291f;--on:#121d24}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#121d24;--card:#1c2b34;--ink:#eef6f2;--leaf:#78d996;--sky:#1d3557;--berry:#ff8fb3;--soft:#17291f;--on:#121d24}
+*,*:before,*:after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.2;margin:0 0 .3em}
+h1{font-size:clamp(2.5rem,8vw,4.8rem);font-weight:800;padding:0 16px}
+h2{font-size:2.3rem;text-align:center;margin-bottom:.8em}
+h3{font-size:1.35rem}
+p{margin:.3em 0}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:9;box-shadow:0 3px 0 #ffd23f}
+nav{display:flex;gap:18px;align-items:center;max-width:1040px;margin:auto;padding:10px 20px;overflow-x:auto;white-space:nowrap}
+nav b{font:800 1.3rem "Baloo 2",sans-serif;margin-right:auto}
+nav a{color:var(--ink);text-decoration:none;font-weight:700}
+nav a:hover{color:var(--berry)}
+.hero{background:var(--sky);text-align:center;padding-top:44px}
+.hero p{max-width:32em;margin:0 auto 20px;padding:0 16px;font-size:1.15rem}
+.btn{display:inline-block;background:var(--berry);color:var(--on);border:0;border-radius:99px;padding:13px 28px;margin:4px;font:700 1.05rem Nunito,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s}
+.btn:hover{transform:translateY(-3px) rotate(-1deg)}
+.btn.alt{background:var(--card);color:var(--ink)}
+.scene{display:block;width:100%;height:clamp(230px,32vw,320px)}
+.cloud{animation:drift 14s ease-in-out infinite alternate}
+.sun{animation:pulse 4s ease-in-out infinite;transform-origin:700px 70px}
+@keyframes drift{to{transform:translateX(60px)}}
+@keyframes pulse{50%{transform:scale(1.12)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+section{padding:56px max(20px,calc(50% - 500px))}
+.band{background:var(--soft)}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--card);border-radius:28px;overflow:hidden;border-bottom:8px solid var(--c);box-shadow:0 8px 24px #0001}
+.body{padding:16px 20px}
+.pic{position:relative;height:190px;display:grid;place-items:center;font-size:5rem;background:radial-gradient(circle,#fff8 35%,transparent 36%),var(--c)}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tiles{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-bottom:40px}
+.tile{width:170px;padding:18px 10px;border-radius:40% 60% 50% 50%/50% 45% 55% 50%;background:var(--c);color:#24413a;text-align:center;font-weight:700;line-height:1.3}
+.tile span{display:block;font-size:2.8rem;line-height:1.4}
+.day{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));padding:0;list-style:none;text-align:center}
+.day li{background:var(--card);border-radius:20px;padding:14px;border-top:6px solid #ffd23f}
+.day b{display:block;font:800 1.5rem "Baloo 2",sans-serif;color:var(--leaf)}
+.price{text-align:center;padding:24px;border-top:8px solid var(--c);border-bottom:0}
+.price strong{display:block;font:800 2.2rem "Baloo 2",sans-serif;color:var(--berry)}
+.note{text-align:center;margin-top:18px}
+form{display:grid;gap:12px;background:var(--card);padding:24px;border-radius:28px}
+input,select{font:inherit;width:100%;padding:12px 16px;border:2px solid #9fcfae;border-radius:14px;background:var(--bg);color:var(--ink)}
+footer{background:#23864a;color:#fff;text-align:center;padding:28px 20px}
+h1 span{display:inline-block;color:var(--berry);animation:hop 1.8s ease-in-out infinite}
+h1 span:nth-child(even){color:var(--leaf);animation-delay:.25s}
+.kid{transform-box:fill-box;transform-origin:bottom;animation:hop 1.4s ease-in-out infinite}
+.bee{animation:buzz 4s ease-in-out infinite alternate}
+.btn{animation:breathe 1.6s ease-in-out infinite}
+.btn:hover,.card:hover,.card:active,.day li:hover{animation:jelly .7s}
+.tile{animation:wobble 4s ease-in-out infinite}
+.tile:nth-child(even){animation-delay:-2s}
+.tile span,.pic i{font-style:normal;animation:wiggle 1.4s ease-in-out infinite}
+.pop{position:fixed;z-index:20;pointer-events:none;font-size:1.4rem;animation:pop .9s ease-out forwards}
+@keyframes hop{0%,55%,100%{transform:none}70%{transform:translateY(-14px) rotate(-6deg) scale(.94,1.08)}82%{transform:scale(1.14,.86)}}
+@keyframes breathe{50%{transform:scale(1.07,.93)}}
+@keyframes jelly{30%{transform:scale(1.07,.92)}50%{transform:scale(.94,1.06)}70%{transform:scale(1.03,.97)}}
+@keyframes wobble{50%{border-radius:60% 40% 45% 55%/45% 60% 40% 55%;transform:rotate(5deg) translateY(-6px)}}
+@keyframes wiggle{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(12deg)}}
+@keyframes buzz{35%{transform:translate(50px,-25px)}70%{transform:translate(110px,15px)}100%{transform:translate(170px,-5px)}}
+@keyframes pop{to{transform:translate(var(--x),var(--y)) scale(1.5) rotate(40deg);opacity:0}}
+</style>
+</head>
+<body>
+<header><nav><b>🌻 Vườn Tuổi Thơ</b><a href="#lop">Lớp học</a><a href="#hoatdong">Hoạt động</a><a href="#tuyensinh">Tuyển sinh</a><a href="#hocphi">Học phí</a><a href="#lienhe">Liên hệ</a></nav></header>
+
+<div class="hero">
+<h1><span>Bé</span> <span>đi</span> <span>học</span> <span>vui</span> <span>quá</span> <span>trời!</span></h1>
+<p>Bé từ 18 tháng đến 5 tuổi được chơi nè, khám phá nè, và được cô thương thiệt nhiều luôn nha 💕</p>
+<a class="btn" href="#tuyensinh">Cho bé qua chơi nha 💖</a><a class="btn alt" href="#lop">Ngó lớp xinh xinh 👀</a>
+<svg class="scene" viewBox="-500 0 2000 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<circle class="sun" cx="700" cy="70" r="42" fill="#ffd23f"/>
+<g class="cloud" fill="#fff" opacity=".9"><circle cx="200" cy="70" r="28"/><circle cx="235" cy="55" r="36"/><circle cx="275" cy="72" r="26"/><circle cx="330" cy="55" r="20"/><circle cx="358" cy="44" r="27"/><circle cx="388" cy="57" r="19"/></g>
+<path d="M-500 200Q-250 150 0 220Q220 130 480 215T1000 190Q1250 150 1500 200V300H-500Z" fill="#8fd17f"/>
+<path d="M420 130L500 68L580 130Z" fill="#e5484d"/><rect x="435" y="128" width="130" height="112" fill="#fff1c9"/>
+<path d="M482 240v-48a18 18 0 0136 0v48Z" fill="#8a5a3b"/>
+<g fill="#5bb8f0"><rect x="447" y="150" width="26" height="26" rx="5"/><rect x="527" y="150" width="26" height="26" rx="5"/></g><circle cx="500" cy="108" r="11" fill="#fff"/>
+<g fill="#8a5a3b"><rect x="343" y="180" width="14" height="70"/><rect x="653" y="180" width="14" height="70"/></g>
+<g fill="#2f9e57"><circle cx="350" cy="165" r="42"/><circle cx="660" cy="165" r="42"/></g>
+<path d="M-500 260Q-250 225 0 265Q250 215 520 255T1000 245Q1250 225 1500 260V300H-500Z" fill="#4fb366"/>
+<g font-size="30"><text x="300" y="285">🌷</text><text class="kid" x="390" y="270">🧒</text><text class="kid" x="580" y="272">👧</text><text class="bee" x="280" y="120">🐝</text><text x="640" y="290">🌼</text><text x="720" y="270">🦋</text></g>
+</svg>
+</div>
+
+<section id="lop"><h2>Lớp xinh của bé yêu 🧸</h2>
+<div class="grid">
+<div class="card" style="--c:#ffd966"><div class="pic"><i>🐣</i><img src="anh/choi-non.jpg" alt="Lớp Chồi Non" onerror="this.remove()"></div><div class="body"><h3>Lớp Chồi Non</h3><p>18–36 tháng. Tập tự lập, tập nói, làm quen nề nếp.</p></div></div>
+<div class="card" style="--c:#9fe08f"><div class="pic"><i>🎨</i><img src="anh/mam.jpg" alt="Lớp Mầm" onerror="this.remove()"></div><div class="body"><h3>Lớp Mầm</h3><p>3–4 tuổi. Tô vẽ, hát múa, kể chuyện và chơi theo nhóm.</p></div></div>
+<div class="card" style="--c:#ffabc6"><div class="pic"><i>🔤</i><img src="anh/la.jpg" alt="Lớp Lá" onerror="this.remove()"></div><div class="body"><h3>Lớp Lá</h3><p>4–5 tuổi. Làm quen chữ cái, con số, chuẩn bị vào lớp 1.</p></div></div>
+</div></section>
+
+<section id="hoatdong" class="band"><h2>Một năm vui xỉu 🎉</h2>
+<div class="tiles">
+<div class="tile" style="--c:#ffd966"><span>🏮</span>Vui hội Trung thu</div>
+<div class="tile" style="--c:#b8eaa8"><span>🌱</span>Bé tập trồng rau</div>
+<div class="tile" style="--c:#aee0ff"><span>🏃</span>Thể thao gia đình</div>
+<div class="tile" style="--c:#ffc2d4"><span>🧧</span>Gói bánh chưng</div>
+<div class="tile" style="--c:#ffcf9e"><span>🎓</span>Lễ ra trường</div>
+</div>
+<h2>Một ngày của bé cưng ☀️</h2>
+<ul class="day">
+<li><b>7:00</b>🤸 Đón bé, thể dục</li><li><b>8:00</b>🥣 Ăn sáng</li><li><b>9:00</b>📚 Học và khám phá</li><li><b>11:00</b>😴 Ăn và ngủ trưa</li><li><b>14:30</b>⚽ Ăn xế, vui chơi</li><li><b>16:30</b>👋 Trả bé</li>
+</ul></section>
+
+<section id="hocphi"><h2>Học phí nè ba mẹ ơi 🐷</h2>
+<div class="grid">
+<div class="card price" style="--c:#ffd966"><h3>Chồi Non</h3><strong>3.200.000 đ</strong></div>
+<div class="card price" style="--c:#9fe08f"><h3>Mầm</h3><strong>2.900.000 đ</strong></div>
+<div class="card price" style="--c:#ffabc6"><h3>Lá</h3><strong>2.900.000 đ</strong></div>
+</div>
+<p class="note">Tiền ăn 45.000 đ/ngày, phí nhập học một lần 1.000.000 đ. Số liệu là ví dụ minh họa.</p></section>
+
+<section id="tuyensinh" class="band"><h2>Tuyển sinh 2027–2028: đi học thôi! 🎒</h2>
+<div class="grid">
+<div><h3>📅 Nhận hồ sơ từ 01/03 đến 31/07/2027</h3><p>Dành cho trẻ từ 18 tháng đến 5 tuổi.</p><p>Hồ sơ gồm đơn xin nhập học, bản sao giấy khai sinh, sổ tiêm chủng và 2 ảnh 3×4 của bé.</p></div>
+<form id="f">
+<input required aria-label="Họ tên phụ huynh" placeholder="Họ tên phụ huynh">
+<input required type="tel" aria-label="Số điện thoại" placeholder="Số điện thoại">
+<select aria-label="Lớp quan tâm"><option>Lớp Chồi Non</option><option>Lớp Mầm</option><option>Lớp Lá</option></select>
+<button class="btn">Đăng ký tham quan</button>
+<p id="kq" role="status"></p>
+</form>
+</div></section>
+
+<section id="lienhe"><h2>Ghé vườn chơi nha 🌷</h2>
+<div class="grid">
+<div class="card body" style="--c:#aee0ff"><h3>📍 Địa chỉ</h3><p>Số 12, đường Hoa Sen, phường ABC, Hà Nội</p></div>
+<div class="card body" style="--c:#ffd966"><h3>📞 Liên hệ</h3><p>0900 000 000<br>lienhe@vuontuoitho.example</p></div>
+<div class="card body" style="--c:#ffabc6"><h3>🕖 Giờ mở cửa</h3><p>Thứ Hai đến thứ Sáu, 7:00–17:00</p></div>
+</div></section>
+
+<footer>🌻 Trường Mầm non Vườn Tuổi Thơ. Bản demo, thông tin chưa chính thức.</footer>
+<script>
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+addEventListener('click',function(e){
+if(!e.detail)return;
+['💖','⭐','🌸','🍭','🎈','✨'].forEach(function(c){
+var s=document.createElement('span');
+s.className='pop';s.textContent=c;
+s.style.left=e.clientX+'px';s.style.top=e.clientY+'px';
+s.style.setProperty('--x',Math.random()*180-90+'px');
+s.style.setProperty('--y',20-Math.random()*120+'px');
+s.onanimationend=function(){s.remove()};
+document.body.appendChild(s);
+});
+});
+}
+document.getElementById('f').addEventListener('submit',function(e){
+e.preventDefault();
+document.getElementById('kq').textContent='🎉 Đăng ký thử thành công. Đây là bản demo nên thông tin chưa được gửi đi.';
+});
+</script>
+</body>
+</html>
